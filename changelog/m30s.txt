@@ -1,0 +1,3 @@
+- Source Changelog: https://t.me/ProjectInfinityX/2050
+- For play integrity, read this: https://t.me/ProjectInfinityX/1611
+- Initial Android 17 build
