@@ -1,3 +1,12 @@
+Date - 29/11/2026
+=================
+- Synced with latest source
+- Added our new los sdm660 based kernel Phoenix
+- Updated LunarisDolby into latest
+- Updated WhyredParts interface
+- Updated audio configs for better output
+- Many more underhood changes
+
 Date - 10/11/2026
 =================
 - Synced with latest source
