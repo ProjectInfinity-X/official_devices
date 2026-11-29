@@ -1,6 +1,13 @@
 Date - 29/11/2026
 =================
 - Synced with latest source
+- Rvert back into southwest kernel
+- Fixed audio related issues
+- Many more underhood changes
+
+Date - 29/11/2026
+=================
+- Synced with latest source
 - Added our new los sdm660 based kernel Phoenix
 - Updated LunarisDolby into latest
 - Updated WhyredParts interface
