@@ -1,5 +1,7 @@
-- Fixed MiuiCamera video recording glitches
-- Improve WiFi connectivity strength 
-- Fixed pink display issues in some games like FF Max etc.
-- Fix incompatible/crash issues in some games like Ludo King etc.
-
+- Add FastCharging support in kernel for all variants
+- Fix kernel sided potential random reboots cases
+- Fix kernel wakeup source leaks and suspend handling
+- Improve refresh rate smoothness and overall display fluidity on all refresh rates
+- Fix some HAL versions mismatch causing linker crashing leading to battery drains.
+- Fix some more issues referenced in logcat
+- Fix kernel status_change and ESR wakeup races
