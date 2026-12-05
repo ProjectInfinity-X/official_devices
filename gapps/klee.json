@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-klee-21.11.2026-GAPPS-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/klee/17/gapps/Project_Infinity-X-4.2-klee-21.11.2026-GAPPS-OFFICIAL.zip",
-			"timestamp": 1795252553,
-			"md5": "ca0b7ee2a5cf6cebd8a343e8621dc77d",
-			"size": 3856923226,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-klee-05.12.2026-GAPPS-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/klee/17/gapps/Project_Infinity-X-4.3-klee-05.12.2026-GAPPS-OFFICIAL.zip",
+			"timestamp": 1796464721,
+			"md5": "56992f56823732e483f29a9ba29c4bb9",
+			"size": 3814368656,
+			"version": "4.3"
 		}
 	]
 }

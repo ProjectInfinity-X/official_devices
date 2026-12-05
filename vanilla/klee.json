@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-klee-21.11.2026-VANILLA-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/klee/17/vanilla/Project_Infinity-X-4.2-klee-21.11.2026-VANILLA-OFFICIAL.zip",
-			"timestamp": 1795264614,
-			"md5": "26c451fdb31c3a6f81424d4cfba9e3e8",
-			"size": 3140600521,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-klee-05.12.2026-VANILLA-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/klee/17/vanilla/Project_Infinity-X-4.3-klee-05.12.2026-VANILLA-OFFICIAL.zip",
+			"timestamp": 1796468245,
+			"md5": "cec9bb5656933f501b252f9473c7c82f",
+			"size": 3097715559,
+			"version": "4.3"
 		}
 	]
 }
