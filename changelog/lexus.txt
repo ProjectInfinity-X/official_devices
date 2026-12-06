@@ -1,7 +1,7 @@
-- Source Changelog (https://t.me/ProjectInfinityX/2049)
-- Nov security patch
-- Last sync 08/11/2026
-- Add Dolby
-- Add ViPER4AndroidFX
-- Add stock oss cam
-- Drop KsnuNext support
+- Source Changelog (https://t.me/ProjectInfinityX/2050)
+- Dec security patch
+- Last sync 06/12/2026
+- Vibration improved in all scenarios
+- Update ViPER4AndroidFX
+- Fixed an issue where the gallery wouldn't display app icons for sharing in stock oss cam
+- Add KsnuNext support and susfs
