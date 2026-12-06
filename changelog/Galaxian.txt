@@ -8,3 +8,15 @@ Date - 10/11/2026
 - Initial official release
 - Synced to latest source
 - Update blobs from Galaxian_B4.1-261029-1756
+
+Date - 4/12/2026
+- Source changelog (https://t.me/ProjectInfinityX/2050)
+- Synced to latest source 
+- Dropped Fenrir support
+- Switched to MTK thermal and Lineage PowerHAL.
+- Enabled ADPF hint sessions for apps, HWUI, and SurfaceFlinger, with related powerhint/scheduler tuning for smoother 120Hz behavior.
+- Tuned interaction boosts, idle frequency scaling, RT uclamp, foreground cgroups, and low-latency audio streaming.
+- Enabled touch in recovery mode
+- Switched to Motorola Dolby Atmos backend
+- Rewrite Dolby Atmos App in Jetpack Compose with Material 3 Expressive 
+- Miscellaneous sepolicy and build fixes

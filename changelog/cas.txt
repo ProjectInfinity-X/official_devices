@@ -1,1 +1,47 @@
-- Addressed a few selinux denials.
+== device/xiaomi/cas ==
+- cas: drop unused 32-bit blobs (camera, QMI, GNSS, BT, misc)
+- cas: SettingsProviderCas: default mobile_data_always_on off
+- cas: sepolicy: Allow hal_camera_default to access zygote_config_prop
+- cas: drop 32-bit camera blobs and unused extra VNDK versions
+- cas: ship stock camera HAL prebuilts and their vendor deps
+- cas: disallow duplicate install rules (BUILD_BROKEN_DUP_RULES := false)
+- cas: load stock audio HAL as audio.primary.xiaomi (plugins renamed to mi_*)
+- cas: use source-built libpiex (watermark symbol comes from lib-watermarkshim)
+- cas: use source-built libgui_vendor and libeffectproxy
+- cas: create firmware mount points via qcom-caf mkdir modules
+- cas: mark IMS framework jars as modules in proprietary-files
+- cas: pin patched ims.apk (TelephonyBaseUtilsStub fix)
+- cas: build media codecs (32-bit) and libOmxVenc from source
+- cas: use source-built vendor libs instead of stock blobs; group PRODUCT_PACKAGES by feature
+- cas: use source-built system libs instead of stock blobs (hidl.base, camera.common, hidltransport, amrnb_common, libyuv, ldac, extphonelib.xml)
+- cas: install libaudioroute-v34 from lineage compat
+- cas: blobs: add post-fixup pins, fix vidhance pin, drop missing qti-telephony-common
+- cas: nfc: switch to NXP SN1xx AIDL HAL
+- cas: sepolicy: Allow platform_app to getattr vendor_sysfs_kgsl
+- cas: sepolicy: Address denials for untrusted_app_34
+- cas: sepolicy: Allow hal_camera_default to getattr zygote_config_prop
+- cas: sepolicy: Allow gpuservice to getattr fs_bpf file
+
+== vendor/xiaomi/cas ==
+- cas: drop unused 32-bit blobs (camera, QMI, GNSS, BT, misc)
+- cas: patchelf remaining libaudioroute.so users to libaudioroute-v34
+- cas: drop unused 32-bit camera blobs (camera HAL is 64-bit only)
+- cas: rename stock audio HAL and plugins to avoid clashing with source modules
+- cas: drop duplicate libpiex blobs
+- cas: drop duplicate libgui_vendor and libeffectproxy blobs
+- cas: install IMS framework jars only via dex_import modules
+- cas: drop duplicate media codec and OmxVenc blobs
+- cas: drop duplicate vendor blobs (ant, btconfigstore, camera ifaces, protobuf, wpa_client, gralloc)
+- cas: drop duplicate system blobs and orphaned files
+- cas: drop stale frameworks.stats and libaudioroute-v34 blob copies
+
+== vendor/xiaomi/cas-miuicamera ==
+- cas-miuicamera: use stock camera provider/device impls and 64-bit gralloc as preferred prebuilts
+- cas-miuicamera: add libcamera_jpegutil_jni.xiaomi.so (from PocoF3Releases device_xiaomi_camera aosp-17)
+- cas-miuicamera: use source-built camera provider and device impls
+- cas-miuicamera: pin patched libcamera_mianode_jni.xiaomi.so
+- cas-miuicamera: drop duplicate vendor.qti.hardware.camera.device@1.0 blobs
+- cas-miuicamera: drop libhidltransport and camera.common@1.0 system blobs
+
+== kernel/xiaomi/cas ==
+- power: bq27z561_fg: report RemainingCapacity as CHARGE_COUNTER

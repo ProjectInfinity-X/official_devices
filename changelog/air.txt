@@ -1,0 +1,4 @@
+Infinity v4.3
+Build Date : 05/12/2026
+- Initial Android-17 official Release
+- Source changelogs (https://t.me/ProjectInfinityX/2050)
