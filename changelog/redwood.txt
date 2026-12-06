@@ -1,4 +1,2 @@
-- Source changelog (https://t.me/ProjectInfinityX/2049)
-- Fixed free fire max magenta screen while launching
-- Fixed miui camera filters
-- Fixed front camera video recording freeze during focus
+- Source changelog (https://t.me/ProjectInfinityX/2050)
+- Updated ViPER4Android
