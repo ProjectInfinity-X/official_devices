@@ -1,6 +1,14 @@
-- Source changelog (https://t.me/ProjectInfinityX/2028)
-- fix issue wpa3 not working
-- a little patch for the camera for the glich feature issue
-- addressing VoLTE calls issues
-- tune zRAM performance
+- Source changelog (https://t.me/ProjectInfinityX/2050)
+- Build OSS WiFi HAL
+
+- vintf Update
+   - IMtkRadioExNtn interface to version 2
+   - IMtkAudio interface to version 2
+   - radio interfaces to version 5
+   - IMtkGnss interface to version 4
+   - IPictureQuality_AIDL interface to version 10
+   - Add vendor.mediatek.hardware.neuropilot.scheduling
+
+- Merge kernel 5.10.248-lts > 5.10.272-lts
+  - Add support bbr plus by default
 - If the photo cannot be opened after taking the picture, use Google Photos. 
