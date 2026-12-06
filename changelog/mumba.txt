@@ -1,22 +1,40 @@
 - Synced Latest Source
-- Switched to OSS kernel
-- Implemented Torch Strength control
-- Implemented Moto Parts (Core Control, Kernel Manager, GPU Manager, Battery Charge Limit & Bypass Charging, Memory/ZRAM Tuning, Clear Speaker, Display Saturation, KProfiles with QS tile, Live System Telemetry, Per-App Refresh Rate, Per-App Thermal Profiles, UFS Storage Health Monitor, plus shortcuts for Display Features, Game Mode, Dolby Atmos, and Moto Gestures)
-- Dropped QTI PowerHAL and migrated to libperfmgr
-- Tuned powerhint configuration for improved performance and efficiency
-- Implemented Game Mode
-- Dropped legacy ZRAM setup
-- Dropped proprietary firmware
-- Enabled CPU temperature reporting in Celsius
-- Defined config_screenRecorderAVCProfileLevel for screen recording
-- Implemented DisplayFeatures
-- Implemented KProfiles
-- Fixed UI blur lag
-- Implemented Bypass Charging
-- Enabled CPU ADPF hint sessions
-- Enabled RKPD (Remote Key Provisioning Daemon)
-- Disabled SDM writeback
-- Switched RenderEngine blur algorithm to Kawase2
-- Fixed ultrawide camera not appearing in Aperture
-- Implemented MMD (Memory Management Daemon)
-- Opted out of VIDEO_ENCODE flag for DeviceAsWebcam
+- Redo Powerhint
+- Update blobs and carrier settings to A171WAAH.31-9-17
+- Import MotCamera5 + postproc
+- Inherit Dolby
+- Revamp LunarisDolby UI with Material 3 Expressive 
+- Added Studio Audio in Dolby, Similar to V4A
+- Add spatial audio
+- Add torch brightness control
+- Add GameBar performance overlay
+- Don't declare NFC on non-NFC SKUs
+- Disable eSIM on non-eSIM variants
+- Fix screen recorder AVC profile level
+- Show CPU temp in Celsius
+- Tweak SurfaceFlinger frame rate categories
+- Drop proprietary firmware
+- Drop KProfiles
+- SELinux fixes and cleanup
+- Introduce Moto Parts
+- Add bypass charging and charge current limit
+- Add memory tuning
+- Add per-app refresh rate and thermal profiles
+- Add live system monitor
+- Add UFS health and manual GC
+- Add Display Features and Game Mode
+- Revamp Moto Parts UI with M3E
+- Fix sysfs permissions and backends
+- Fix main switch toggles
+- Rename kernel to CarbonKernel
+- Add BakaSU + SUSFS v2.4.0
+- Add Boeffla wakelock blocker
+- Enable RCU lazy
+- Fix modem hang on a dead MHI ring
+- F2FS GC and fsync tweaks
+- ZRAM upstream updates
+- Power-efficient workqueues
+- Memory and copy_page optimizations
+- Block/loop fixes
+- BPF and SELinux optimizations
+- Fix drm/msm snprintf overflow
