@@ -1,0 +1,15 @@
+==================================================
+Infinity-Frogger Changelog
+==================================================
+Initial Build — Nothing Phone (4a) (frogger)
+- Base: Project Infinity-X 4.3 (Android 17)
+
+Working:
+- Mobile Data
+- Wi-Fi
+- Camera
+- GPS
+
+Known Issues:
+- Glyph Interface not working
+- NFC not working
