@@ -1,3 +1,14 @@
+Date - 06/12/2026
+=================
+- Synced with latest source
+- Force the big core CPU governor to schedutil
+- Switch back into phoenix kernel
+- Switch into lineage ir aidl hal
+- Added ir spi support
+- Switched into uclamp
+- Enabled UFFD GC
+- Many more underhood changes
+
 Date - 29/11/2026
 =================
 - Synced with latest source
