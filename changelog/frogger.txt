@@ -1,0 +1,13 @@
+==================================================
+Infinity-Frogger Changelog
+==================================================
+Initial Build — Nothing Phone (4a) (frogger)
+- Base: Project Infinity-X 4.3 (Android 17) 
+- Firmware is included Frogger-C5.0-261023-2145
+
+Working:
+- Mobile Data
+- Wi-Fi
+- Camera
+- GPS
+- Glyph
