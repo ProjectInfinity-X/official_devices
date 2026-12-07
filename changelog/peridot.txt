@@ -1,5 +1,17 @@
-- Source Changelog (https://t.me/ProjectInfinityX/2049)
-- Addressed multiple Denials
-- Fixed an issue where Mi Cam Photos took time to show in Gallery
-- Fixed lag on LockScreen while Unlocking with Fingerprint
-- Bring Back GameBar
+- Source Changelog (https://t.me/ProjectInfinityX/2050)
+- Addressed authsecret denial
+- Labeled HypSys stack
+- Ship MemLogger from Audio-HAL
+- Route non-offload codecs to the QTI Bluetooth module
+- Addressed Multiple denials
+- Preserve hardware CPU minimum frequencies
+- Drop qti test scripts
+- Remove thermal_message boot_complete wait and write
+- Tuned Hal-Display nodes to fix composer drop during extensive use and scroll
+- Tuned foreground, top-app, system-background, and foreground cpuset
+- Tone down Uclamp boosting
+- Tuned DDR and L3 nodes
+- Added Walt nodes for performance
+- Bumped Expensive Rendering
+- Fully Switch to ADPF for Ui performance
+- Fixed Game mode nodes for powerhal and fix sustained performance

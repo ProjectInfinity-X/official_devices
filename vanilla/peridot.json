@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-peridot-11.11.2026-VANILLA-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/peridot/17/vanilla/Project_Infinity-X-4.2-peridot-11.11.2026-VANILLA-OFFICIAL.zip",
-			"timestamp": 1794385541,
-			"md5": "ca08e3fc85ebb4852774d03bbbd89f9f",
-			"size": 2970454318,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-peridot-05.12.2026-VANILLA-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/peridot/17/vanilla/Project_Infinity-X-4.3-peridot-05.12.2026-VANILLA-OFFICIAL.zip",
+			"timestamp": 1796483752,
+			"md5": "2d68b953cf82c0fc2102766cfa51ec48",
+			"size": 2930240428,
+			"version": "4.3"
 		}
 	]
 }

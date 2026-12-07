@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-peridot-11.11.2026-GAPPS-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/peridot/17/gapps/Project_Infinity-X-4.2-peridot-11.11.2026-GAPPS-OFFICIAL.zip",
-			"timestamp": 1794385541,
-			"md5": "671a95849382b06fa8489213115fddc4",
-			"size": 3665440938,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-peridot-05.12.2026-GAPPS-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/peridot/17/gapps/Project_Infinity-X-4.3-peridot-05.12.2026-GAPPS-OFFICIAL.zip",
+			"timestamp": 1796482308,
+			"md5": "3b501d77f2c0f65f68f059338e18c967",
+			"size": 3645683532,
+			"version": "4.3"
 		}
 	]
 }
