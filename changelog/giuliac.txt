@@ -1,3 +1,18 @@
+Device: Oneplus Ace 5
+Device code name : Giuliac
+Device maintainer: franlop77
+
+Date - 08/12/2026
+=================
+
+- Source changelog (https://t.me/ProjectInfinityX/2050)
+- Synced to latest source
+- Nuke Aperture camera
+- Switch to LunarisDolby
+- LunarisDolby App with Material 3 Expressive 
+
+=================
+
 - Source changelog (https://t.me/ProjectInfinityX/2049)
 - Fixed a few bugs (OTA...)
 - Improved the behavior of the automatic brightness
