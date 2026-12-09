@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-komodo-19.11.2026-GAPPS-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/komodo/17/gapps/Project_Infinity-X-4.2-komodo-19.11.2026-GAPPS-OFFICIAL.zip",
-			"timestamp": 1795098815,
-			"md5": "ff5ed1df2c08eb64a34595cdc35732d0",
-			"size": 3171898342,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-komodo-09.12.2026-GAPPS-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/komodo/17/gapps/Project_Infinity-X-4.3-komodo-09.12.2026-GAPPS-OFFICIAL.zip",
+			"timestamp": 1796784035,
+			"md5": "ed3d5a3c371aa318e3d5d917de4b8bf1",
+			"size": 3134275012,
+			"version": "4.3"
 		}
 	]
 }
