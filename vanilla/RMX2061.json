@@ -1,12 +1,12 @@
 {
         "response": [
                 {
-                        "filename": "Project_Infinity-X-4.2-RMX2061-19.11.2026-VANILLA-OFFICIAL.zip",
-                        "download": "https://sourceforge.net/projects/infinity-x/files/RMX2061/17/vanilla/Project_Infinity-X-4.2-RMX2061-19.11.2026-VANILLA-OFFICIAL.zip",
-                        "timestamp": 1795101116,
-                        "md5": "28086f96d35625a3a13f14c59510bc85",
-                        "size": 1695655249,
-                        "version": "4.2"
+                        "filename": "Project_Infinity-X-4.3-RMX2061-09.12.2026-VANILLA-OFFICIAL.zip",
+                        "download": "https://sourceforge.net/projects/infinity-x/files/RMX2061/17/vanilla/Project_Infinity-X-4.3-RMX2061-09.12.2026-VANILLA-OFFICIAL.zip",
+                        "timestamp": 1796781678,
+                        "md5": "7c29d3fe916e2fa005d818cc7376aa0f",
+                        "size": 1641220653,
+                        "version": "4.3"
                 }
         ]
 }
