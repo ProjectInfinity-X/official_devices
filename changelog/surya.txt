@@ -1,5 +1,7 @@
 - Source Changelog (https://projectinfinity-x.com/changelog/)
 - Shipped With Leica Camera
 - Shipped with Dolby
-- FW Included
+- FW not included
+- IR Blaster Fixed
+- Treewide Cleanup (Need Cleanflash)
 - Minor fixes and changes
