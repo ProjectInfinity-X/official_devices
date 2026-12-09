@@ -1,3 +1,11 @@
+Released Date - 09/12/2026
+==========================
+- Source changelog (https://t.me/ProjectInfinityX/2050) v4.3 release
+- Fixed inbuilt music player no sound when turn on Viper4Android.
+- Update new Viper4Android apps. 
+- Fixed pink screen issue in some games like FF Max and fix some games compatibility.
+- Fixed modules mount in kernelsu-next
+
 Released Date - 19/11/2026
 ==========================
 - Source changelog (https://t.me/ProjectInfinityX/2049) v4.2 release
