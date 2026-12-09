@@ -1,5 +1,5 @@
--- https://projectinfinity-x.com/changelog/
+- Source Changelog (https://projectinfinity-x.com/changelog/)
 
--- Switch to strix kernel
--- Inlined leica camera on gapps build only
+-- fixed kpostinstallerror on adb sideload rom
+-- improve system animation response
 -- Other minor changes and improvements

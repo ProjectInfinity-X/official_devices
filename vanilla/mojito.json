@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-mojito-07.11.2026-VANILLA-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/mojito/17/vanilla/Project_Infinity-X-4.2-mojito-07.11.2026-VANILLA-OFFICIAL.zip",
-			"timestamp": 1794037229,
-			"md5": "40418500f3667450c300317869199a83",
-			"size": 1727025054,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-mojito-10.12.2026-VANILLA-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/mojito/17/vanilla/Project_Infinity-X-4.3-mojito-10.12.2026-VANILLA-OFFICIAL.zip",
+			"timestamp": 1796870980,
+			"md5": "01896b228e1602a112d62cf94cd89b2a",
+			"size": 1576970559,
+			"version": "4.3"
 		}
 	]
 }
