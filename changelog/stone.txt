@@ -1,4 +1,15 @@
-- Source changelog (https://t.me/ProjectInfinityX/2029)
-- Fix low and suppressed in-call mic volume
-- Disable default frame rate limit for games
-- Revert Configure SQLite to operate in MEMORY mode
+- Source changelog (https://t.me/ProjectInfinityX/2050)
+- December 2026 Security Patch
+- Fully fix all mic related issues
+- Fix aperture crashing when switching to .9 (macro cam) in video mode
+- Rebase on latest los kernel
+- Compile kernel with latest clang 24.0.1
+- Various fixes to parts
+- Minor tree cleanup
+- Use display blobs from fogos
+- Tweak powerhint for efficiency
+- cleanup init.qcom.rc
+- Don't pin camera app to save memory
+- Disable legacy nearby presence broadcasts
+- Downscale task snapshots to 70%
+- Disable bluetooth on first boot
