@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-onyx-14.11.2026-GAPPS-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/onyx/17/gapps/Project_Infinity-X-4.2-onyx-14.11.2026-GAPPS-OFFICIAL.zip",
-			"timestamp": 1794672040,
-			"md5": "df7fb0771dd74297652d6c4bdeab949d",
-			"size": 4574598953,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-onyx-12.12.2026-GAPPS-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/onyx/17/gapps/Project_Infinity-X-4.3-onyx-12.12.2026-GAPPS-OFFICIAL.zip",
+			"timestamp": 1797068777,
+			"md5": "645976ee2052d343cf6f5ede168b7edb",
+			"size": 4532171431,
+			"version": "4.3"
 		}
 	]
 }

@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-onyx-14.11.2026-VANILLA-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/onyx/17/vanilla/Project_Infinity-X-4.2-onyx-14.11.2026-VANILLA-OFFICIAL.zip",
-			"timestamp": 1794668919,
-			"md5": "a134f1e1739d48edb33f3bc7bc76531f",
-			"size": 3858969926,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-onyx-12.12.2026-VANILLA-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/onyx/17/vanilla/Project_Infinity-X-4.3-onyx-12.12.2026-VANILLA-OFFICIAL.zip",
+			"timestamp": 1797072525,
+			"md5": "f94cbc684416577bcdf5b65dc5d87094",
+			"size": 3816175108,
+			"version": "4.3"
 		}
 	]
 }

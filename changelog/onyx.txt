@@ -1,5 +1,17 @@
 - Source Changelog (https://projectinfinity-x.com/changelog/)
 
+Date: 12-12-2026
+=================
+
+- Fixed pixel sound ringtone while vibration enabled.
+- Updated powerhint.json for better scrolling in apps.
+- Updated dolby audio and vision.
+- leicacam: Fixed HDR10+ video recording encoding and kept 4K resolution in HDR10+ / Night Video
+- leicacam: Fixed front screen-flash brightness, HDR toggle reset, and Pro video EIS switching
+- leicacam: Fixed 120fps/240fps slow-motion playback speed, Beautify presets, and Live OCR on global/India builds
+- leicacam: Fixed watermark preview lag, thumbnail loading, and GainMap color leak when HDR is off
+- Other more changes and improvements.
+
 Date: 14-11-2026
 =================
 
