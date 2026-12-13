@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-garnet-22.11.2026-VANILLA-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/garnet/17/vanilla/Project_Infinity-X-4.2-garnet-22.11.2026-VANILLA-OFFICIAL.zip",
-			"timestamp": 1795346713,
-			"md5": "778071949a78362aa8d51351bbc03b30",
-			"size": 2302044995,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-garnet-13.12.2026-VANILLA-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/garnet/17/vanilla/Project_Infinity-X-4.3-garnet-13.12.2026-VANILLA-OFFICIAL.zip",
+			"timestamp":1797168242,
+			"md5": "e2a5866c12ef5b3b51a4f29b7e797f73",
+			"size": 2270804041,
+			"version": "4.3"
 		}
 	]
 }
