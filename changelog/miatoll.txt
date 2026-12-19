@@ -1,2 +1,2 @@
-- Increased Thermal Charging Throttle To 40C
-- Source Changelog (https://t.me/ProjectInfinityX/2049)
+- Merged Latest SM8150 kernel changes
+- Source Changelog (https://t.me/ProjectInfinityX/2050)
