@@ -2,10 +2,24 @@ Device: OnePlus 7
 Device code name : guacamoleb
 Device maintainer: H A R I S H
 
-Date - 11/23/2026
+Date - 12/22/2026
 =================
-• Source Changelog: https://t.me/ProjectInfinityX/2049
-• Sync kernel with LineageOS
+• Source Changelog: https://t.me/ProjectInfinityX/2050
+• Upgraded the audio and voice-trigger stack for Android 17: fixed call audio crashes, reversed left/right speaker channels after voice chat or screen rotation, gaming mic-toggle audio lag, microphone/USB audio routing, and "OK Google" hotword detection
+• Improved Bluetooth audio startup reliability
+• Updated Umbra audio to v0.99.15 with spatial audio support and automatic track-change detection for the adaptive equalizer
+• Improved Dolby Atmos: fixed app profile switching, separate memory for USB and headphone jack audio, and Quick Settings tile responsiveness
+• Upgraded the sensor stack for Android 17, improving proximity sensor reliability during calls and overall motion sensor accuracy
+• Improved auto-brightness responsiveness so screen-capture delays no longer stall brightness adjustments
+• Improved thermal management efficiency for better temperature handling with less background polling
+• Ambient Display / Always-On Display settings now apply immediately without needing a reboot
+• Improved OnePlus Camera stability in portrait mode and fixed battery temperature reading
+• Fixed a Wi-Fi Display (screen casting) compatibility issue
+• Kernel: Fixed double-tap to wake from Always-On Display and on the first tap after waking up
+• Kernel: Fixed storage resume issues to help prevent black-screen hangs
+• Kernel: Improved audio/speaker calibration, proximity sensing, alert slider stability, and mobile data timeout handling
+• Kernel: Synced with LineageOS and merged numerous Linux & Qualcomm security patches
+• Kernel (Rooted builds): Updated KernelSU Next and SuSFS (v2.4.0) with improved app hiding and security fixes
 
 Note: 
 • Flash rooted boot image to boot partition to get KernelSuNext and SuSFS
