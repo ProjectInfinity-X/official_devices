@@ -1,4 +1,12 @@
 Infinity v4.3
-Build Date : 05/12/2026
-- Initial Android-17 official Release
-- Source changelogs (https://t.me/ProjectInfinityX/2050)
+Build Date : 22/12/2026
+ - Fixed 390Hz gpu cap
+ - Switched to sugov_ext governor
+ - Switched to aidl hwcomposer
+ - Fixed GPS location
+ - Fixed Screen recording
+ - Fixed proximity for novatek panels
+ - Fixed echoing while on call
+ - Added SKU properties
+ - Upstreamed kernel to 5.15.194
+ - Source changelogs (https://t.me/ProjectInfinityX/2050)
