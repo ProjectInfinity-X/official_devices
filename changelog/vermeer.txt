@@ -2,6 +2,28 @@ Device: Poco F6 Pro / Redmi K70
 Device codename : vermeer
 Device maintainer: Lunark
 
+Date - 22-12-2026
+=================
+- Source changelog (https://t.me/ProjectInfinityX/2050)
+- KernelOSS Upstream 5.15.227
+- Include FW OS3.0.306.0.WNKMIXM
+- Update blobs from OS3.0.304.0.WMKCNXM(Socrates) and OS3.0.306.0.WNKMIXM(Vermeer)
+- Bring back THP
+- Dolby atmos
+- Miuicamera
+- Add Gamebar
+- Add Resolution Switcher
+- New section for touch sampling rate
+- Camera issues mostly resolved
+- Switch to common lineage AIDL IR Service
+- Import system wfd blobs
+- Enable casefolding support on userdata
+- properties: Enable incremental FS feature
+- properties: Update Skia Tracing Properties
+- display: Update panel cmd to match stock
+- display: Add missing charge-screen nodes
+- cnss2: Select xiaomi bdf and regdb using hardware ID (Fixes: LineageOS/issues#1234)
+
 Date - 04-10-2026
 =================
 - Source changelog (https://t.me/ProjectInfinityX/2017)
