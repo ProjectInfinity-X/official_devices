@@ -1,1 +1,2 @@
-• v4.3 Release
+• Synced with latest source
+• Fixed previous issues
