@@ -1,1 +1,50 @@
-- Fix Vulkan/ANGLE device initialization failures on Mali r49p1 userspace driver
+!!!CLEAN FLASH HIGHLY RECOMMENDED!!!
+
+New kernel
+- Linux 6.12.97 (2024) instead of 4.14 (2017), based on Google's android16-6.12.
+- Mali GPU kernel driver r49p1 instead of r32p1.
+- Single core work is 9 to 13% faster, storage writes are 10% faster.
+- Multi-Gen LRU: the same work takes 25% less time when memory is full.
+- 64 KB memory pages. Apps opened 7% sooner with them in our test.
+
+Screen
+- Color modes added: Natural, Boosted and Saturated.
+- Anti flicker mode (DC dimming) for low brightness.
+- Up to 800 nits in strong sunlight.
+- 480 Hz touch.
+- Far fewer dropped frames while scrolling at 120 Hz.
+- Auto brightness is no longer too dark.
+- No more brightness jumps in the dark when the refresh rate changes.
+- Double tap to wake fixed on the always-on display.
+
+Battery and charging
+- 67 W charging fixed.
+- The lock screen no longer keeps the CPU busy while the screen is off.
+- The always-on display no longer keeps the phone awake.
+- Wi-Fi goes to its sleep mode when the screen turns off.
+
+Calls and network
+- 5G SA and VoNR added in Turkey.
+- VoLTE fixed for Iranian SIMs.
+- BBR added.
+- 11 call volume steps instead of 7.
+- Bluetooth headsets no longer stay silent in the first call after a restart.
+- Incoming calls work before the first unlock.
+
+Video
+- No more green or broken videos in Chrome and in apps that use it.
+- Vertical videos use the hardware decoder.
+- The camera no longer crashes in beauty and bokeh video, or freezes while it tracks an object.
+- Video colors no longer change when the volume bar opens.
+- YouTube Shorts no longer shrink when they start.
+
+New in Settings
+- System: a heat profile for each app.
+- Display: sharper videos, in five levels.
+- Sound: speaker cleaning.
+- Network & internet: 5G SA on or off.
+
+Other fixes
+- The launcher no longer closes by itself.
+- Fingerprint unlock no longer fails at times with the screen off.
+- Battery health is shown in Device diagnostics.
