@@ -29,8 +29,8 @@ Simply upgrade via OTA updater
 
 **Not required for the ROM itself.** The ROM works without root.
 
-**Kernel (BakaSU + SUSFS + NoMount):** https://t.me/akifbuilds/2196
+**Kernel (BakaSU + SUSFS + NoMount):** https://t.me/romlar31/349
 
-**Required manager (BakaSU) and NoMount manager (module):** https://t.me/akifbuilds/2197
+**Required manager (BakaSU):** https://t.me/romlar31/350
 
 Use the manager from the post above. Older BakaSU releases will show "manager update required".
