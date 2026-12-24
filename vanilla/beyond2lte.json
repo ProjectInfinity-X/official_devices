@@ -1,12 +1,12 @@
 {
 	"response": [
 		{
-			"filename": "Project_Infinity-X-4.2-beyond2lte-23.11.2026-VANILLA-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/beyond2lte/17/vanilla/Project_Infinity-X-4.2-beyond2lte-23.11.2026-VANILLA-OFFICIAL.zip",
-			"timestamp": 1795476016,
-			"md5": "9bb880dce6eb4d31deb0307e5629b93c",
-			"size": 1663614931,
-			"version": "4.2"
+			"filename": "Project_Infinity-X-4.3-beyond2lte-24.12.2026-VANILLA-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/infinity-x/files/beyond2lte/17/vanilla/Project_Infinity-X-4.3-beyond2lte-24.12.2026-VANILLA-OFFICIAL.zip",
+			"timestamp": 1798080983,
+			"md5": "39a77ea5cc8acf751647d62dc9feca18",
+			"size": 1616208580,
+			"version": "4.3"
 		}
 	]
 }
