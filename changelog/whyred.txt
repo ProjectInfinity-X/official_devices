@@ -1,3 +1,26 @@
+Date - 24/12/2026
+=================
+- Synced with latest source
+- Force the big core CPU governor to schedutil
+- Switch into lineage ir aidl hal
+- Added ir spi support
+- Switched into uclamp
+- Updated gps blobs from zebra helios
+- Prevent Soterservice from crash
+- Use f2fs default for data 
+- Tune powerhint for performance
+- Updated surfaceflinger props
+- Switch to qti thermal hal
+- Enable ir hal in boot time
+- Fixed fastboot loop due to uclamp
+- Updated kernel into latest v0.3.0
+- Fixed telegram video error issue
+- Tune powerhint to fix high idle drain
+- Fixed dolby crash
+- Updated dolby indo language translation
+- Improved dolby ui and animations
+- Many more underhood changes
+
 Date - 06/12/2026
 =================
 - Synced with latest source
