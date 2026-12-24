@@ -1,2 +1,12 @@
-- Ram Optimized and Leaks are Fixed
-- Switched to Common Mediatek Audio
+- Kernel updated to 5.10.275
+- The interface is now drawn with Vulkan
+- Open source Wi-Fi HAL
+- Up to 96 MB more free RAM, memory settings match the stock ROM
+- Apps no longer get stuck at background speed after unlocking
+- The launcher no longer closes by itself, and Clear all always works
+- Volume keys work up to the loudest step in calls
+- Fixed the echo canceller in calls
+- Bluetooth headsets no longer stay silent in calls
+- Incoming calls work before the first unlock
+- Status bar and notification shade no longer redraw for nothing
+- Removed MediaTek's adaptive contrast (AAL)
