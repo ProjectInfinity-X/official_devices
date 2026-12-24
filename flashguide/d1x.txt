@@ -4,7 +4,7 @@ Recommended Recovery: Infinity X recovery. Can be found [HERE](https://drive.goo
 
 1.Power off your device.
 
-2.Simultaneously press and hold Volume Up + Bixby + Power until recovery appears.
+2.With the phone plugged into a computer by USB, simultaneously press and hold Volume Up + Power until recovery appears.
 
 3.In recovery, go to Advanced > Enter fastbootd.
 

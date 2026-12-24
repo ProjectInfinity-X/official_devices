@@ -2,8 +2,15 @@ Device: Samsung Galaxy S10+
 Device code name : beyond2lte
 Device maintainer: FrEeRuNnEr4EvEr
 
-Device Changelog 11/24/2026
-- Bumped FrEeRuNnErKeRnEl to version 3.9-r2
-- Added WPA3 wifi support
-- Switched from KernelSU-Next to KazeSU with susFS v2.4.0
-- Swithed to Gralloc4 allocator
+Device Changelog 12/23/2026
+- GPU: Now respects the maximum clock set from sysfs
+- Added a new boot animation
+- Added the BORE CPU scheduler
+- Bumped FrEeRuNnErKeRnEl to version 4.0
+- Added NoMount v2.4.0
+- Switched to FinaSU
+- Updated SUSFS to v2.5.0
+- Switched to the open source Linaro camera
+- Updated Widevine DRM to v15 from Samsung Galaxy A14
+- Ril: Restored the ICCID notifications
+- Switched to Samsung Galaxy A55 RIL stack
