@@ -1,4 +1,8 @@
-- Source Changelog: https://t.me/ProjectInfinityX/2049
+- Source Changelog: https://t.me/ProjectInfinityX/2050
 - For play integrity, read this: https://t.me/ProjectInfinityX/1611
 - Merge Kernel from LineageOS
-- Rename MotoNrEnabler to MotoExtTelephony
+- audio: Restore A2DP offload devices
+- audio: Use the Moto NN calibration for handset VoIP
+- power: Enable ADPF hint sessions
+- recovery: Don't force USB peripheral mode
+- Restore uclamp task profiles over the API 30 ones
