@@ -3,3 +3,6 @@
 - Fix mic issues with WhatsApp & other audio related configs
 - Rebase SF offset && touchtimers
 - Added Miuicamera
+- Rebase Device tree
+- Improve DeepSleep
+- Switch back to default Sf offset durations(Improve UI/UX animations)
