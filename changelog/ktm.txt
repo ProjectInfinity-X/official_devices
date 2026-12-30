@@ -2,6 +2,10 @@ Device: OnePlus Ace 6
 Device codename : ktm
 Device maintainer: NullCode1337
 
+Date - 29/12/2026
+=================
+- Source changelog (https://t.me/ProjectInfinityX/2050)
+
 Date - 13/11/2026
 =================
 - Source changelog (https://t.me/ProjectInfinityX/2049)
