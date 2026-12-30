@@ -1,10 +1,1 @@
-- 5G SA and VoNR added for Turkey
-- Fixed GPS
-- Fixed Wi-Fi dropping with screen off
-- Fixed silent calls on Bluetooth headsets
-- Fixed 2G/3G call recording
-- Fixed SIM on/off needing a reboot
-- 5 GHz and WPA3 hotspot fixed
-- Fixed fingerprint on AOD and screen off (please test)
-- Fixed 60 Hz mode
-- Fixed low mic volume in recordings
+- Fixed "No service" and Wi-Fi calling drops on 5G SA
