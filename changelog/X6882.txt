@@ -1,0 +1,9 @@
+- Source changelog (https://t.me/ProjectInfinityX/1606)
+- Built PowerOffAlarm
+- Removed duplicate properties
+- Dropped EngineerMode
+- init: Properly reset uclamp values after boot
+- Build VBMeta image with --set_hashtree_disabled_flag
+- properties: Set default voice call volume to 9
+- Set GPU governor to simple_ondemand
+- Set zRAM size to 4GB

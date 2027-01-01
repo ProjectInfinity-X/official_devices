@@ -1,0 +1,36 @@
+Recommended Recovery: https://t.me/jvaswb/763
+
+Prerequisites:
+1. Reboot your device into Fastboot mode.
+2. Connect your device to PC via USB and run:
+
+`fastboot flash --slot=all vendor_boot <filename>.img`
+
+3. Reboot into Recovery:
+
+`fastboot reboot recovery`
+
+Flashing Instructions:
+
+Clean Flash:
+1. Go to Wipe > Format Data > type `yes` to confirm.
+2. Go to Menu > ADB & Sideload.
+3. (Optional) Tick "Reflash OrangeFox after flashing a ROM", then swipe to start sideload.
+4. Sideload the ROM zip from PC:
+
+`adb sideload <filename>.zip`
+
+5. Reboot System.
+
+Dirty Flash:
+1. Boot into OrangeFox Recovery.
+2. Go to Menu > ADB & Sideload.
+3. (Optional) Tick "Reflash OrangeFox after flashing a ROM", then swipe to start sideload.
+4. Sideload the ROM zip from PC:
+
+`adb sideload <filename>.zip`
+
+5. Reboot System.
+
+OTA Update:
+Simply upgrade via the built-in OTA updater.
